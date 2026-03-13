@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="1600" viewBox="0 0 2400 1600" role="img" aria-label="Hero food image placeholder">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#14532d"/>
+      <stop offset="100%" stop-color="#0c0a09"/>
+    </linearGradient>
+  </defs>
+  <rect width="2400" height="1600" fill="url(#bg)"/>
+  <circle cx="450" cy="300" r="180" fill="#f59e0b" opacity="0.22"/>
+  <circle cx="1900" cy="1200" r="260" fill="#22c55e" opacity="0.2"/>
+  <text x="1200" y="720" text-anchor="middle" fill="#ecfccb" font-size="88" font-family="Arial, sans-serif" font-weight="700">Hero Food Image Placeholder</text>
+  <text x="1200" y="820" text-anchor="middle" fill="#d9f99d" font-size="42" font-family="Arial, sans-serif">Replace with: hero-food.jpg (2400x1600)</text>
+</svg>
