@@ -3,21 +3,24 @@ import { SITE_CONFIG } from "@/lib/site-config";
 import { BUTTON_PRIMARY } from "@/lib/ui";
 
 export function FeaturedMenu() {
+  const { highlights, menuCategories, menuLink, sections } = SITE_CONFIG;
+  const { highlightsHeading, eyebrow, title, fullMenuCtaLabel } =
+    sections.featuredMenu;
+
   return (
     <section id="menu" className="bg-white py-16 sm:py-20">
       <div className="mx-auto max-w-7xl space-y-12 px-4 sm:px-6 lg:px-8">
+        <h2 className="text-2xl font-black sm:text-3xl">{highlightsHeading}</h2>
+
         <ul className="m-0 grid list-none gap-6 p-0 md:grid-cols-2 xl:grid-cols-3">
-          {SITE_CONFIG.highlights.map((item) => (
+          {highlights.map((item) => (
             <li
-              key={item}
+              key={item.title}
               className="rounded-3xl border border-stone-200 bg-white p-6 shadow-sm"
             >
-              <div className="mb-3 inline-flex rounded-full bg-[var(--brand-tint-soft)] px-3 py-1 text-xs font-bold uppercase tracking-[0.18em] text-[var(--brand-primary-dark)]">
-                {SITE_CONFIG.sections.featuredMenu.highlightsBadge}
-              </div>
-              <div className="text-lg font-bold">{item}</div>
+              <div className="text-lg font-bold">{item.title}</div>
               <p className="mt-2 text-sm leading-6 text-stone-600">
-                {SITE_CONFIG.sections.featuredMenu.highlightDescription}
+                {item.description}
               </p>
             </li>
           ))}
@@ -25,20 +28,14 @@ export function FeaturedMenu() {
 
         <div>
           <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
-            <SectionHeading
-              eyebrow={SITE_CONFIG.sections.featuredMenu.eyebrow}
-              title={SITE_CONFIG.sections.featuredMenu.title}
-            />
-            <a
-              href={SITE_CONFIG.menuLink}
-              className={`${BUTTON_PRIMARY} w-fit`}
-            >
-              {SITE_CONFIG.sections.featuredMenu.fullMenuCtaLabel}
+            <SectionHeading eyebrow={eyebrow} title={title} />
+            <a href={menuLink} className={`${BUTTON_PRIMARY} w-fit`}>
+              {fullMenuCtaLabel}
             </a>
           </div>
 
           <ul className="m-0 mt-8 grid list-none gap-6 p-0 lg:grid-cols-3">
-            {SITE_CONFIG.menuCategories.map((group) => (
+            {menuCategories.map((group) => (
               <li
                 key={group.title}
                 className="rounded-3xl border border-stone-200 bg-stone-50 p-6"

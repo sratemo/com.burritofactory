@@ -34,6 +34,11 @@ export type MenuCategory = {
   items: string[];
 };
 
+export type HighlightCard = {
+  title: string;
+  description: string;
+};
+
 export type NavLink = {
   label: string;
   href: string;
@@ -74,7 +79,7 @@ export type RestaurantTemplateContent = {
   cuisineTypes: string[];
   priceRange: string;
   navLinks: NavLink[];
-  highlights: string[];
+  highlights: HighlightCard[];
   heroStats: { label: string; value: string }[];
   featuredItems: FeaturedItem[];
   menuCategories: MenuCategory[];
@@ -113,8 +118,7 @@ export type RestaurantTemplateContent = {
       featuredDescription: string;
     };
     featuredMenu: {
-      highlightsBadge: string;
-      highlightDescription: string;
+      highlightsHeading: string;
       eyebrow: string;
       title: string;
       fullMenuCtaLabel: string;

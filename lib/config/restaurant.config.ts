@@ -40,12 +40,36 @@ export const RESTAURANT_TEMPLATE_CONTENT: RestaurantTemplateContent = {
   ],
 
   highlights: [
-    "Made-to-order burritos with grilled meats and fresh toppings",
-    "Breakfast, lunch, and dinner service with early opening hours",
-    "Fast direct online ordering for pickup at both locations",
-    "Family meals, party trays, and office catering available",
-    "Consistent quality and fast service for busy weekdays",
-    "Simple mobile ordering flow with clear menu and pricing",
+    {
+      title: "Fresh off the grill",
+      description:
+        "We prep meats, salsas, and toppings daily, then cook to order so your tacos and burritos arrive hot and flavorful.",
+    },
+    {
+      title: "Pickup without the wait",
+      description:
+        "Order online in a minute and pick up fast at either location, even during the lunch rush.",
+    },
+    {
+      title: "Breakfast burritos, early",
+      description:
+        "Beat the morning scramble with filling breakfast burritos made fresh with eggs, potatoes, cheese, and your choice of protein.",
+    },
+    {
+      title: "Party trays made easy",
+      description:
+        "Feeding a crew? Place a large order or request catering and we will help you set up trays everyone will actually eat.",
+    },
+    {
+      title: "Trusted by local regulars",
+      description:
+        "Folks in El Centro and Poway come back for friendly service, generous portions, and food that stays consistent.",
+    },
+    {
+      title: "Direct ordering that is simple",
+      description:
+        "Use our direct online menu for clear pricing, easy customization, and accurate pickup details from your phone.",
+    },
   ],
 
   heroStats: [
@@ -196,9 +220,7 @@ export const RESTAURANT_TEMPLATE_CONTENT: RestaurantTemplateContent = {
         "See popular picks with pricing up front and place your order in minutes.",
     },
     featuredMenu: {
-      highlightsBadge: "Why locals choose us",
-      highlightDescription:
-        "Built for nearby customers who want quick ordering, clear menu options, and dependable pickup.",
+      highlightsHeading: "Why locals choose us",
       eyebrow: "Featured menu",
       title: "Popular burritos, tacos, and plates near you.",
       fullMenuCtaLabel: "View Menu",
